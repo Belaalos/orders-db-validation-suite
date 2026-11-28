@@ -1,6 +1,6 @@
-# SQL Data Quality Tests
+# Orders DB Validation Suite
 
-![CI](https://github.com/Belaalos/sql-data-quality-tests/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Belaalos/orders-db-validation-suite/actions/workflows/ci.yml/badge.svg)
 
 pytest checks that treat data like a testable product: a small SQLite shop database gets checked for nulls, duplicates, broken foreign keys, invalid values and totals that do not add up.
 
